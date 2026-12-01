@@ -1,17 +1,16 @@
 {
   "product": "TRIANGLE LIVE",
-  "version": "1.1.0",
-  "build": 4,
-  "date": "2026-11-29",
+  "version": "1.2.0",
+  "build": 5,
+  "date": "2026-12-01",
   "notes": [
-    "Sign in with Google: only the team and approved accounts open the app",
-    "Updates arrive by themselves, never during a broadcast",
-    "BUILD WITH US: send the team an idea from the app"
+    "CALL: a call never goes on without its recording",
+    "CALL: when a call ends, the lead's page opens so the rep can log it"
   ],
   "mac": {
-    "url": "https://github.com/TriangleMusic/squad-downloads/releases/download/triangle-live-v1.1.0/TriangleLive-1.1.0.zip",
-    "sha256": "5b9a17bab5e26913120fd8bad854fdf4967aecac12fd76b5164cf8a0980357a6",
-    "size": 78128252
+    "url": "https://github.com/TriangleMusic/squad-downloads/releases/download/triangle-live-v1.2.0/TriangleLive-1.2.0.zip",
+    "sha256": "aa43fdf5a4ed76442cf488a449426fdf6399dd7cc65413edc5f54fe0f172d579",
+    "size": 78177792
   },
   "win": null
 }
