@@ -1,16 +1,16 @@
 {
   "product": "TRIANGLE LIVE",
-  "version": "1.2.0",
-  "build": 5,
-  "date": "2026-12-01",
+  "version": "1.2.1",
+  "build": 6,
+  "date": "2026-12-02",
   "notes": [
-    "CALL: a call never goes on without its recording",
-    "CALL: when a call ends, the lead's page opens so the rep can log it"
+    "Security: web pages can no longer reach the app's local control API",
+    "Stream Deck and local tools work as before"
   ],
   "mac": {
-    "url": "https://github.com/TriangleMusic/squad-downloads/releases/download/triangle-live-v1.2.0/TriangleLive-1.2.0.zip",
-    "sha256": "aa43fdf5a4ed76442cf488a449426fdf6399dd7cc65413edc5f54fe0f172d579",
-    "size": 78177792
+    "url": "https://github.com/TriangleMusic/squad-downloads/releases/download/triangle-live-v1.2.1/TriangleLive-1.2.1.zip",
+    "sha256": "d1051514435715db547e5e40a5793169ad3062aca9f53aa88b8921f47baa75e0",
+    "size": 78179727
   },
   "win": null
 }
